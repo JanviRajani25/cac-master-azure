@@ -1,0 +1,23 @@
+{
+    "name": "ds_processed_cac_master",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_adls_cacmaster",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "DelimitedText",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileName": "cac_master_output.csv",
+                "fileSystem": "processed"
+            },
+            "columnDelimiter": ",",
+            "escapeChar": "\\",
+            "firstRowAsHeader": true,
+            "quoteChar": "\""
+        },
+        "schema": []
+    }
+}

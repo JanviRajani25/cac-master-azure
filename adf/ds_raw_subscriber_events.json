@@ -1,0 +1,73 @@
+{
+    "name": "ds_raw_subscriber_events",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_adls_cacmaster",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "DelimitedText",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileName": "raw_subscriber_events.csv",
+                "fileSystem": "raw"
+            },
+            "columnDelimiter": ",",
+            "escapeChar": "\\",
+            "firstRowAsHeader": true,
+            "quoteChar": "\""
+        },
+        "schema": [
+            {
+                "name": "subscriber_id",
+                "type": "String"
+            },
+            {
+                "name": "customer_id",
+                "type": "String"
+            },
+            {
+                "name": "event_date",
+                "type": "String"
+            },
+            {
+                "name": "event_type",
+                "type": "String"
+            },
+            {
+                "name": "customer_type",
+                "type": "String"
+            },
+            {
+                "name": "oracle_product_code",
+                "type": "String"
+            },
+            {
+                "name": "contract_end_date",
+                "type": "String"
+            },
+            {
+                "name": "dealer_id",
+                "type": "String"
+            },
+            {
+                "name": "sales_channel",
+                "type": "String"
+            },
+            {
+                "name": "rr_price",
+                "type": "String"
+            },
+            {
+                "name": "equipment_actual_charge",
+                "type": "String"
+            },
+            {
+                "name": "bto_selling_price",
+                "type": "String"
+            }
+        ]
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

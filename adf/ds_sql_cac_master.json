@@ -1,0 +1,88 @@
+{
+    "name": "ds_sql_cac_master",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_azure_sql",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [
+            {
+                "name": "subscriber_id",
+                "type": "varchar"
+            },
+            {
+                "name": "customer_id",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "event_date",
+                "type": "date"
+            },
+            {
+                "name": "event_type",
+                "type": "varchar"
+            },
+            {
+                "name": "sales_channel",
+                "type": "varchar"
+            },
+            {
+                "name": "oracle_product_code",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "device_average_price",
+                "type": "decimal",
+                "precision": 18,
+                "scale": 4
+            },
+            {
+                "name": "upfront_payment",
+                "type": "decimal",
+                "precision": 18,
+                "scale": 4
+            },
+            {
+                "name": "contract_term",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "contract_end_date",
+                "type": "date"
+            },
+            {
+                "name": "init_debt_value",
+                "type": "decimal",
+                "precision": 18,
+                "scale": 4
+            },
+            {
+                "name": "monthly_cac",
+                "type": "decimal",
+                "precision": 18,
+                "scale": 4
+            },
+            {
+                "name": "hrs_exception",
+                "type": "varchar"
+            },
+            {
+                "name": "sch_status",
+                "type": "varchar"
+            },
+            {
+                "name": "loaded_date",
+                "type": "date"
+            }
+        ],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "cac_master"
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "name": "ds_sql_stg_contract_terms",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_azure_sql",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [
+            {
+                "name": "subscriber_id",
+                "type": "varchar"
+            },
+            {
+                "name": "customer_id",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "contract_term",
+                "type": "int",
+                "precision": 10
+            }
+        ],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "stg_contract_terms"
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

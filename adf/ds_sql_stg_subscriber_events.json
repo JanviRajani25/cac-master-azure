@@ -1,0 +1,17 @@
+{
+    "name": "ds_sql_stg_subscriber_events",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "ls_azure_sql",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "stg_subscriber_events"
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}
